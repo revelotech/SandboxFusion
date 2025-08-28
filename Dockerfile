@@ -1,3 +1,4 @@
+# This is far from an ideal solution, but avoids having to build the Dockerfile from scratch and simply applies the code patch needed.
 FROM volcengine/sandbox-fusion:server-20250609
 
 # Installing python dependencies
